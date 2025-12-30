@@ -1,0 +1,177 @@
+{
+	"info": {
+		"_postman_id": "6b02e5fe-4897-4dad-bf25-ba475aad395f",
+		"name": "My Collection",
+		"description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50756100",
+		"_collection_link": "https://sonialuo10-2174448.postman.co/workspace/Yalin-Sonia-Luo's-Workspace~f4078363-db7f-48fc-88f0-528e6cfb500b/collection/50756100-6b02e5fe-4897-4dad-bf25-ba475aad395f?action=share&source=collection_link&creator=50756100"
+	},
+	"item": [
+		{
+			"name": "Pruebas_Crud_Vuelos",
+			"item": [
+				{
+					"name": "Get - Todos los vuelos",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/vuelos",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"vuelos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get - Vuelo por empresa",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Get - Vuelos por fecha",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Get - Vuelo por destino",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Get - Vuelo por Id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/vuelos/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"vuelos",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "POST - Añadir Vuelo",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nombreVuelo\": \"JB23456\",\r\n  \"empresa\": \"Turkish Airlines\",\r\n  \"lugarSalida\": \"Belgica\",\r\n  \"lugarLlegada\": \"Tukia\",\r\n  \"fechaSalida\": \"2026-07-05\",\r\n  \"fechaLlegada\": \"2026-07-06\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/vuelos",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"vuelos"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PUT - Actualizar vuelo",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n            \"nombreVuelo\": \"JB23456\",\r\n            \"empresa\": \"Turkish Airlines\",\r\n            \"lugarSalida\": \"Bruselas\",\r\n            \"lugarLlegada\": \"Tukia\",\r\n            \"fechaSalida\": \"2026-07-06\",\r\n            \"fechaLlegada\": \"2026-07-06\",\r\n        }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/vuelos/12",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"vuelos",
+								"12"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete - Eliminar Vuelo",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/vuelos/11",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"vuelos",
+								"11"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PATCH  - Restaurar vuelo",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/vuelos/11",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"vuelos",
+								"11"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
